@@ -1,0 +1,269 @@
+{
+  "version": 2,
+  "framework": {
+    "name": "nextjs",
+    "version": "15.x"
+  },
+  "buildCommand": "next build",
+  "outputDirectory": ".next",
+  "installCommand": "npm ci",
+  "devCommand": "next dev",
+  "regions": [
+    "fra1",
+    "bom1",
+    "dxb1"
+  ],
+  "functions": {
+    "app/api/**/*.js": {
+      "maxDuration": 30,
+      "memory": 1024,
+      "regions": ["fra1", "bom1"]
+    },
+    "app/api/reports/route.js": {
+      "maxDuration": 60,
+      "memory": 2048,
+      "regions": ["fra1", "bom1"]
+    },
+    "app/api/auth/**/*.js": {
+      "maxDuration": 10,
+      "memory": 512,
+      "regions": ["fra1", "bom1"]
+    }
+  },
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "X-Frame-Options",
+          "value": "DENY"
+        },
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "X-XSS-Protection",
+          "value": "1; mode=block"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        },
+        {
+          "key": "Permissions-Policy",
+          "value": "geolocation=(self), microphone=(), camera=()"
+        },
+        {
+          "key": "Strict-Transport-Security",
+          "value": "max-age=31536000; includeSubDomains; preload"
+        },
+        {
+          "key": "Content-Security-Policy",
+          "value": "default-src 'self'; script-src 'self' 'unsafe-inline' 'unsafe-eval' https://vercel.live https://maps.googleapis.com https://www.google-analytics.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https: blob:; media-src 'self'; connect-src 'self' https://api.dubairoadquality.com https://maps.googleapis.com https://www.google-analytics.com; frame-src 'self' https://maps.google.com https://www.google.com; object-src 'none'; base-uri 'self'; manifest-src 'self';"
+        }
+      ]
+    },
+    {
+      "source": "/api/(.*)",
+      "headers": [
+        {
+          "key": "Access-Control-Allow-Origin",
+          "value": "https://dubairoadquality.com"
+        },
+        {
+          "key": "Access-Control-Allow-Methods",
+          "value": "GET, POST, PUT, DELETE, OPTIONS"
+        },
+        {
+          "key": "Access-Control-Allow-Headers",
+          "value": "Content-Type, Authorization, X-Requested-With"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "no-store, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/_next/static/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
+    },
+    {
+      "source": "/images/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=2592000, s-maxage=31536000"
+        }
+      ]
+    },
+    {
+      "source": "/icons/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
+    },
+    {
+      "source": "/(robots\\.txt|sitemap\\.xml|manifest\\.json|favicon\\.ico)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=3600, s-maxage=86400"
+        }
+      ]
+    }
+  ],
+  "redirects": [
+    {
+      "source": "/home",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/index",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/road-conditions",
+      "destination": "/road-quality",
+      "permanent": true
+    },
+    {
+      "source": "/news",
+      "destination": "/news-updates",
+      "permanent": true
+    },
+    {
+      "source": "/blog",
+      "destination": "/news-updates",
+      "permanent": true
+    },
+    {
+      "source": "/contact-us",
+      "destination": "/contact",
+      "permanent": true
+    },
+    {
+      "source": "/reports/create",
+      "destination": "/report-issue",
+      "permanent": true
+    },
+    {
+      "source": "/admin",
+      "destination": "/dashboard",
+      "permanent": false
+    }
+  ],
+  "rewrites": [
+    {
+      "source": "/sitemap.xml",
+      "destination": "/api/sitemap"
+    },
+    {
+      "source": "/robots.txt",
+      "destination": "/api/robots"
+    },
+    {
+      "source": "/rss.xml",
+      "destination": "/api/rss"
+    },
+    {
+      "source": "/feed",
+      "destination": "/api/rss"
+    }
+  ],
+  "trailingSlash": false,
+  "cleanUrls": true,
+  "buildEnv": {
+    "NEXT_TELEMETRY_DISABLED": "1",
+    "NODE_ENV": "production"
+  },
+  "env": {
+    "NEXT_PUBLIC_SITE_URL": "@next_public_site_url",
+    "NEXT_PUBLIC_GOOGLE_MAPS_API_KEY": "@next_public_google_maps_api_key",
+    "NEXT_PUBLIC_GA_ID": "@next_public_ga_id",
+    "NEXT_PUBLIC_APP_NAME": "@next_public_app_name",
+    "DATABASE_URL": "@database_url",
+    "NEXTAUTH_SECRET": "@nextauth_secret",
+    "NEXTAUTH_URL": "@nextauth_url",
+    "GOOGLE_CLIENT_ID": "@google_client_id",
+    "GOOGLE_CLIENT_SECRET": "@google_client_secret",
+    "EMAIL_SERVER_HOST": "@email_server_host",
+    "EMAIL_SERVER_PORT": "@email_server_port",
+    "EMAIL_SERVER_USER": "@email_server_user",
+    "EMAIL_SERVER_PASSWORD": "@email_server_password",
+    "EMAIL_FROM": "@email_from",
+    "ADMIN_EMAIL": "@admin_email",
+    "RTA_API_KEY": "@rta_api_key",
+    "OPENAI_API_KEY": "@openai_api_key"
+  },
+  "crons": [
+    {
+      "path": "/api/cron/update-road-data",
+      "schedule": "0 */6 * * *"
+    },
+    {
+      "path": "/api/cron/generate-sitemap",
+      "schedule": "0 2 * * *"
+    },
+    {
+      "path": "/api/cron/cleanup-reports",
+      "schedule": "0 1 * * 0"
+    }
+  ],
+  "routes": [
+    {
+      "src": "^/api/health$",
+      "methods": ["GET"],
+      "dest": "/api/health"
+    },
+    {
+      "src": "^/api/reports/(create|list|update|delete)$",
+      "methods": ["GET", "POST", "PUT", "DELETE"],
+      "dest": "/api/reports/$1"
+    },
+    {
+      "src": "^/api/auth/(.*)$",
+      "dest": "/api/auth/$1"
+    },
+    {
+      "src": "^/news-updates/([^/]+)$",
+      "dest": "/news-updates/$1"
+    },
+    {
+      "src": "^/road-quality/([^/]+)$",
+      "dest": "/road-quality/$1"
+    }
+  ],
+  "github": {
+    "enabled": true,
+    "autoAlias": false
+  },
+  "images": {
+    "domains": [
+      "dubairoadquality.com",
+      "cdn.dubairoadquality.com",
+      "images.unsplash.com",
+      "res.cloudinary.com"
+    ],
+    "formats": ["image/webp", "image/avif"],
+    "minimumCacheTTL": 2592000,
+    "dangerouslyAllowSVG": false,
+    "contentSecurityPolicy": "default-src 'self'; script-src 'none'; sandbox;"
+  },
+  "outputFileTracing": true,
+  "experimental": {
+    "optimizeCss": true,
+    "gzipSize": true
+  }
+}

@@ -1,0 +1,76 @@
+[build]
+  command = "npm install --legacy-peer-deps && npm run build"
+  publish = "out"
+
+[build.environment]
+  NODE_VERSION = "20"
+
+# For Next.js App Router static export - each route becomes its own index.html
+[[redirects]]
+  from = "/"
+  to = "/index.html"
+  status = 200
+
+[[redirects]]
+  from = "/about-roads"
+  to = "/about-roads/index.html"
+  status = 200
+
+[[redirects]]
+  from = "/contact"
+  to = "/contact/index.html"
+  status = 200
+
+[[redirects]]
+  from = "/future-projects"
+  to = "/future-projects/index.html"
+  status = 200
+
+[[redirects]]
+  from = "/news"
+  to = "/news/index.html"
+  status = 200
+
+[[redirects]]
+  from = "/privacy-policy"
+  to = "/privacy-policy/index.html"
+  status = 200
+
+[[redirects]]
+  from = "/quality-standards"
+  to = "/quality-standards/index.html"
+  status = 200
+
+[[redirects]]  
+  from = "/terms-of-service"
+  to = "/terms-of-service/index.html"
+  status = 200
+
+[[redirects]]
+  from = "/tourist-routes"
+  to = "/tourist-routes/index.html"
+  status = 200
+
+[[redirects]]
+  from = "/traffic-rules"
+  to = "/traffic-rules/index.html"
+  status = 200
+
+# Fallback for any other routes
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Frame-Options = "DENY"
+    X-XSS-Protection = "1; mode=block"
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+
+[[headers]]
+  for = "/_next/static/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"

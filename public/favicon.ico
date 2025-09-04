@@ -1,0 +1,21 @@
+<svg width="32" height="32" viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="32" height="32" fill="#0f1420" rx="3"/>
+  
+  <!-- Main highway structure -->
+  <rect x="4" y="12" width="24" height="8" fill="#667085" rx="2"/>
+  
+  <!-- Road lanes (white dividers) -->
+  <rect x="4" y="14.5" width="24" height="0.5" fill="#ffffff" opacity="0.6"/>
+  <rect x="4" y="17" width="24" height="0.5" fill="#ffffff" opacity="0.6"/>
+  
+  <!-- Curved overpass/interchange element -->
+  <path d="M8 8 Q16 4 24 8 Q20 12 12 12 Q8 10 8 8 Z" fill="#e3e6ea" opacity="0.8"/>
+  
+  <!-- Modern building silhouette -->
+  <rect x="26" y="6" width="4" height="10" fill="#ffffff" opacity="0.4"/>
+  <rect x="2" y="8" width="3" height="8" fill="#ffffff" opacity="0.3"/>
+  
+  <!-- Accent dot (representing Dubai's innovation) -->
+  <circle cx="16" cy="26" r="2" fill="#10b981"/>
+</svg>

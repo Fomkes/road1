@@ -1,0 +1,258 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:news="http://www.google.com/schemas/sitemap-news/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+
+  <!-- Homepage -->
+  <url>
+    <loc>https://dubairoadreview.com/</loc>
+    <lastmod>2024-12-19</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+
+  <!-- Main Content Pages -->
+  <url>
+    <loc>https://dubairoadreview.com/about-roads</loc>
+    <lastmod>2024-12-18</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <url>
+    <loc>https://dubairoadreview.com/quality-standards</loc>
+    <lastmod>2024-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <url>
+    <loc>https://dubairoadreview.com/traffic-rules</loc>
+    <lastmod>2024-12-16</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <url>
+    <loc>https://dubairoadreview.com/future-projects</loc>
+    <lastmod>2024-12-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <url>
+    <loc>https://dubairoadreview.com/tourist-routes</loc>
+    <lastmod>2024-12-14</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <url>
+    <loc>https://dubairoadreview.com/news</loc>
+    <lastmod>2024-12-19</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <url>
+    <loc>https://dubairoadreview.com/contact</loc>
+    <lastmod>2024-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- Legal Pages -->
+  <url>
+    <loc>https://dubairoadreview.com/privacy-policy</loc>
+    <lastmod>2024-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://dubairoadreview.com/terms-of-service</loc>
+    <lastmod>2024-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <!-- News Articles -->
+  <url>
+    <loc>https://dubairoadreview.com/news/dubai-metro-expansion-2025</loc>
+    <lastmod>2024-12-19</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <news:news>
+      <news:publication>
+        <news:name>Dubai Roads Review</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2024-12-19</news:publication_date>
+      <news:title>Dubai Metro Blue and Green Lines Set for Major Expansion in 2025</news:title>
+    </news:news>
+  </url>
+
+  <url>
+    <loc>https://dubairoadreview.com/news/smart-traffic-lights-pilot</loc>
+    <lastmod>2024-12-18</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <news:news>
+      <news:publication>
+        <news:name>Dubai Roads Review</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2024-12-18</news:publication_date>
+      <news:title>AI-Powered Smart Traffic Light System Reduces Congestion by 30%</news:title>
+    </news:news>
+  </url>
+
+  <url>
+    <loc>https://dubairoadreview.com/news/sheikh-zayed-road-upgrades</loc>
+    <lastmod>2024-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <news:news>
+      <news:publication>
+        <news:name>Dubai Roads Review</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2024-12-17</news:publication_date>
+      <news:title>Sheikh Zayed Road Infrastructure Upgrades Complete Ahead of Schedule</news:title>
+    </news:news>
+  </url>
+
+  <url>
+    <loc>https://dubairoadreview.com/news/autonomous-vehicle-testing</loc>
+    <lastmod>2024-12-16</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <news:news>
+      <news:publication>
+        <news:name>Dubai Roads Review</news:name>
+        <news:language>en</language>
+      </news:publication>
+      <news:publication_date>2024-12-16</news:publication_date>
+      <news:title>Dubai Launches First Phase of Autonomous Vehicle Testing on Public Roads</news:title>
+    </news:news>
+  </url>
+
+  <url>
+    <loc>https://dubairoadreview.com/news/road-safety-campaign-2024</loc>
+    <lastmod>2024-12-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <news:news>
+      <news:publication>
+        <news:name>Dubai Roads Review</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2024-12-15</news:publication_date>
+      <news:title>Dubai Police Launch Comprehensive Road Safety Awareness Campaign</news:title>
+    </news:news>
+  </url>
+
+  <url>
+    <loc>https://dubairoadreview.com/news/electric-vehicle-charging-network</loc>
+    <lastmod>2024-12-14</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <news:news>
+      <news:publication>
+        <news:name>Dubai Roads Review</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2024-12-14</news:publication_date>
+      <news:title>DEWA Expands Electric Vehicle Charging Network Across Dubai</news:title>
+    </news:news>
+  </url>
+
+  <url>
+    <loc>https://dubairoadreview.com/news/expo-road-legacy-projects</loc>
+    <lastmod>2024-12-13</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <news:news>
+      <news:publication>
+        <news:name>Dubai Roads Review</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2024-12-13</news:publication_date>
+      <news:title>Expo 2020 Road Infrastructure Projects Continue to Benefit Dubai Residents</news:title>
+    </news:news>
+  </url>
+
+  <url>
+    <loc>https://dubairoadreview.com/news/bike-lane-expansion</loc>
+    <lastmod>2024-12-12</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <news:news>
+      <news:publication>
+        <news:name>Dubai Roads Review</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2024-12-12</news:publication_date>
+      <news:title>Dubai Announces 500km Cycling Track Network by 2026</news:title>
+    </news:news>
+  </url>
+
+  <!-- Additional Service Pages -->
+  <url>
+    <loc>https://dubairoadreview.com/rta-services</loc>
+    <lastmod>2024-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://dubairoadreview.com/emergency-contacts</loc>
+    <lastmod>2024-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://dubairoadreview.com/road-maps</loc>
+    <lastmod>2024-12-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://dubairoadreview.com/construction-updates</loc>
+    <lastmod>2024-12-19</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- Category Pages -->
+  <url>
+    <loc>https://dubairoadreview.com/news/category/infrastructure</loc>
+    <lastmod>2024-12-19</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://dubairoadreview.com/news/category/traffic</loc>
+    <lastmod>2024-12-19</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://dubairoadreview.com/news/category/safety</loc>
+    <lastmod>2024-12-18</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://dubairoadreview.com/news/category/technology</loc>
+    <lastmod>2024-12-18</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+</urlset>
